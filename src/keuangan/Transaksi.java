@@ -1,4 +1,6 @@
 // Transaksi.java
+package keuangan;
+
 public class Transaksi {
     private String tanggal;     // format yyyy-MM-dd
     private String kategori;
@@ -19,7 +21,13 @@ public class Transaksi {
         this.tipe = tipe;
     }
 
-    // getter semua field + setter bila perlu
+    // getter semua field
+    public String getTanggal() { return tanggal; }
+    public String getKategori() { return kategori; }
+    public String getKeterangan() { return keterangan; }
+    public double getNominal() { return nominal; }
+    public String getTipe() { return tipe; }
+    
 
     public String toCsv() {
         // koma pada keterangan diganti agar CSV tidak rusak (String operation)
