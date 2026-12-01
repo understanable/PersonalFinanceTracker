@@ -6,10 +6,14 @@ Kelas : C
 ## Program yang dibuat : PersonalFinanceTracker
 Sebuah prosederhana berbasis java swing yang digunakan untuk mengelola keuangan pribadi yang mencatat pemasukan, pengeluaran, dan menampilkan laporan keuangan dalam bentuk tabel.
 
-## dokumentasi : 
+## Dokumentasi : 
+Percobaan mengisi tabel
 ![percobaan mengisi tabel](images/templateisi.png) 
+Hasil percobaan mengisi tabel
 ![hasil percobaan mengisi tabel](images/hasildariisi.png)
+Percobaan exception 1
 ![percobaan exception1](images/exception1.png)
+Percobaan exception 2
 ![percobaan exception2](images/exception2.png)
 
 
